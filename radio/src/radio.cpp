@@ -1,4 +1,6 @@
 #include "radio.h"
+#include <Arudino.h>
+
 
 void populateRadioPacket (struct RadioPacket *packet, superbike::Context *context) {
     findMinMax(
