@@ -26,7 +26,7 @@ static void markFirmwareHealthy() {
 }
 
 static bool bikeIsSafeForUpdate() {
-  return true;   // TODO: real CAN-derived state
+  return true;   // TODO
 }
 
 void otaBegin() {
