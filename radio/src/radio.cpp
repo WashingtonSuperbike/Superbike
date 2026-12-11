@@ -4,7 +4,7 @@
 
 void populateRadioPacket (struct RadioPacket *packet, superbike::Context *context) {
     findMinMax(
-        context->battery_voltages.hv_cell_voltages, 
+        context->battery_voltages.cell_voltages, 
         CELL_COUNT, 
         &packet->max_cell_voltage, 
         &packet->min_cell_voltage
